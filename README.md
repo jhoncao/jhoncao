@@ -1,4 +1,4 @@
-### Hi, I'm Jhon 👋
+### Hi, I'm John 👋
 
 Backend & systems architect with ~18 years building large-scale systems.
 Now focused on **AI/LLM-powered automation** and developer tooling.
